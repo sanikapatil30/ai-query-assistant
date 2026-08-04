@@ -1,9 +1,12 @@
 # AI Query Assistant
 
 A full-stack AI-powered web app. Users type a question into a chat UI; a Flask
-REST API backend forwards it to the OpenAI API and returns a structured JSON
-response. The frontend is plain HTML/CSS/JavaScript using the Fetch API, with
-session-based chat history, error handling, and CORS support.
+REST API backend forwards it to the Google Gemini API and returns a structured
+JSON response. The frontend is plain HTML/CSS/JavaScript using the Fetch API,
+with session-based chat history, error handling, and CORS support.
+
+**Live Demo:** https://sanikapatil30.github.io/ai-query-assistant/
+**Backend API:** https://ai-query-assistant-pds4.onrender.com/api/health
 
 ```
 ai-query-assistant/
