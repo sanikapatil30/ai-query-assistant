@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>AI Query Assistant</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="app-header">
+      <h1>AI Query Assistant</h1>
+      <button id="clearBtn" class="clear-btn" title="Clear chat history">Clear Chat</button>
+    </header>
+
+    <main id="chatWindow" class="chat-window">
+      <div class="message assistant">
+        <span class="bubble">Hi! Ask me anything and I'll do my best to help.</span>
+      </div>
+    </main>
+
+    <div id="errorBanner" class="error-banner" hidden></div>
+
+    <form id="queryForm" class="query-form">
+      <input
+        id="queryInput"
+        type="text"
+        placeholder="Type your question..."
+        autocomplete="off"
+        required
+      />
+      <button type="submit" id="sendBtn">Send</button>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

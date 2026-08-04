@@ -1,0 +1,13 @@
+# Environment variables (NEVER commit real API keys)
+.env
+backend/.env
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
